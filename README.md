@@ -8,11 +8,11 @@ LLM systems · Retrieval-Augmented Generation (RAG) · AI agents · Backend engi
 
 Open to English-speaking AI engineering, backend and platform engineering roles in Paris and remote.
 
-[Portfolio](https://syedtashfin.com) · [Case studies](https://syedtashfin.com/case-studies) · [Open-source contributions](#open-source) · [Teaching portfolio](https://syedtashfin.com/teaching) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Email](mailto:syed@syedtashfin.com)
+[Portfolio](https://syedtashfin.com) · [Case studies](https://syedtashfin.com/case-studies) · [Open-source contributions](#open-source) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Email](mailto:syed@syedtashfin.com)
 
 </div>
 
-I am an AI engineer and English-medium AI and computer science lecturer (intervenant en intelligence artificielle et informatique, cours en anglais) based in the Paris region. My engineering work focuses on reliable LLM applications, RAG, agent systems and the infrastructure that supports them.
+I am an applied AI and platform engineer based in Paris, France, focused on reliable LLM applications, retrieval-augmented generation (RAG), AI agents, backend systems and production infrastructure. I work across Python, TypeScript, FastAPI, Kubernetes, CI/CD and OpenTelemetry.
 
 **Selected merged upstream work:** [Model Context Protocol TypeScript SDK #2862](https://github.com/modelcontextprotocol/typescript-sdk/pull/2862) and [OpenTelemetry browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429). [See the verified contribution record below.](#open-source)
 
@@ -119,18 +119,11 @@ Full write-up: [LC Website & Network Security Hardening — audit → remediatio
 | --- | --- | --- |
 | Linux · Docker · Kubernetes · Helm · Argo CD · GitHub Actions | TypeScript · Python · FastAPI · Fastify · PostgreSQL | OpenTelemetry · Prometheus · Grafana · LangGraph · LangChain · RAG · pgvector · Ollama |
 
-## Teaching & technical education
-
-I teach AI, Python programming, data analytics, computer science, cybersecurity and digital skills in English in higher-education settings in the Paris region. My teaching portfolio describes the modules, course design and practical classroom work.
-
-- [Teaching portfolio — English-medium AI & computer science lecturer in Paris](https://syedtashfin.com/teaching)
-- [Freelance-Teaching repository](https://github.com/SyedTashfin/Freelance-Teaching) — teaching microsite source.
-
 ## Get in touch
 
 Open to applied-AI, LLM-systems, backend and platform roles — Paris or remote. The fastest read is the [six-page engineering brief](assets/from-commit-to-observable-rollback.pdf); the deepest is the [portfolio evidence map](https://syedtashfin.com/evidence-map).
 
-[Email](mailto:syed@syedtashfin.com) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Portfolio](https://syedtashfin.com) · [Teaching portfolio](https://syedtashfin.com/teaching)
+[Email](mailto:syed@syedtashfin.com) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Portfolio](https://syedtashfin.com)
 
 <div align="center">
 
