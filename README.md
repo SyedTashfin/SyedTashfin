@@ -1,18 +1,22 @@
 <div align="center">
 
-[![Applied AI engineering, and the platform work underneath it](assets/platform-engineering-banner.gif)](https://syedtashfin.com/case-studies)
+# Syed Mohammad Shah Mostafa (Syed Tashfin)
 
-# Syed Mohammad Shah Mostafa (Tash)
+### Applied AI & Platform Engineer in Paris, France
 
-### Applied AI & Platform Engineer — I build systems that complain before your users do
+LLM systems · Retrieval-Augmented Generation (RAG) · AI agents · Backend engineering · Kubernetes · Observability
 
-Paris, France · Targeting English-speaking applied-AI, LLM-systems, backend and platform engineering roles
+Open to English-speaking AI engineering, backend and platform engineering roles in Paris and remote.
 
-Merged upstream: [MCP TypeScript SDK #2862](https://github.com/modelcontextprotocol/typescript-sdk/pull/2862) — shipped in `@modelcontextprotocol/client@2.2.0` · [OpenTelemetry browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429) — merged 11 Nov 2026, shipped in `@opentelemetry/browser-instrumentation@0.12.1`
-
-[Portfolio](https://syedtashfin.com) · [Engineering brief](assets/from-commit-to-observable-rollback.pdf) · [Case studies](https://syedtashfin.com/case-studies) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Email](mailto:syed@syedtashfin.com)
+[Portfolio](https://syedtashfin.com) · [Case studies](https://syedtashfin.com/case-studies) · [Open-source contributions](#open-source) · [Teaching portfolio](https://syedtashfin.com/teaching) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Email](mailto:syed@syedtashfin.com)
 
 </div>
+
+I am an AI engineer and English-medium AI and computer science lecturer (intervenant en intelligence artificielle et informatique, cours en anglais) based in the Paris region. My engineering work focuses on reliable LLM applications, RAG, agent systems and the infrastructure that supports them.
+
+**Selected merged upstream work:** [Model Context Protocol TypeScript SDK #2862](https://github.com/modelcontextprotocol/typescript-sdk/pull/2862) and [OpenTelemetry browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429). [See the verified contribution record below.](#open-source)
+
+[![Applied AI engineering and the platform work underneath it](assets/platform-engineering-banner.gif)](https://syedtashfin.com/case-studies)
 
 ## What I do
 
@@ -80,6 +84,21 @@ Work lands upstream in maintained projects. Each entry states its real status �
 | **[OpenTelemetry JS contrib #3669](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3669)**<br>`fix(instrumentation-long-task): deprecate package` | **Merged** · 19 Nov 2026 · release pending | Deprecation notice, runtime warning and regression test for the long-task package ahead of its removal. |
 | **[OpenTelemetry JS contrib #3788](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3788)**<br>`test(instrumentation-aws-sdk): make three silent-pass tests assert their failure paths` | In review | Three AWS SDK instrumentation tests passed whether or not the behaviour they describe worked: a matcher that was never chained, error-path assertions stranded inside a `catch`, and six streaming tests that exited early — which the test runner counts as a pass. Each now fails when the behaviour breaks. |
 
+| **[GitGuardian ggshield #1635](https://github.com/GitGuardian/ggshield/pull/1635)** | **Merged** | Replay pushed refs to the local hook and ggshield. |
+| **[Praxi-Bot #447](https://github.com/emreocell/Praxi-Bot/pull/447)** | **Merged** | Map catalog secrets to the variable and header read by the server. |
+| **[Praxi-Bot #445](https://github.com/emreocell/Praxi-Bot/pull/445)** | **Merged** | Add MCP header secret templates, including the GitHub entry. |
+| **[Praxi-Bot #441](https://github.com/emreocell/Praxi-Bot/pull/441)** | **Merged** | Refresh stale catalog pins and follow the Todoist rename. |
+| **[Praxi-Bot #438](https://github.com/emreocell/Praxi-Bot/pull/438)** | **Merged** | Replace archived GitLab and Brave Search MCP packages. |
+
+**Contribution snapshot (4 December 2026):** 8 merged external pull requests and 5 open external pull requests, based on GitHub search for this account. See [merged PRs](https://github.com/pulls?q=is%3Apr+author%3ASyedTashfin+is%3Amerged+-user%3ASyedTashfin) and [open PRs](https://github.com/pulls?q=is%3Apr+author%3ASyedTashfin+is%3Aopen+-user%3ASyedTashfin).
+
+Other open upstream work (not merged):
+
+- [MCP TypeScript SDK #3245](https://github.com/modelcontextprotocol/typescript-sdk/pull/3245) — preserve resumption token when a resumed stream ends before an event with an ID.
+- [OpenTelemetry Python GenAI #1079](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1079) — Agno token usage and cached prompt tokens.
+- [Mistral Common #358](https://github.com/mistralai/mistral-common/pull/358) — drop images and audio from messages removed by truncation.
+- [OpenTelemetry Python GenAI #871](https://github.com/open-telemetry/opentelemetry-python-genai/pull/871) — parse a file-like Bedrock request body.
+
 Process: reproduce the issue → propose a focused change → sign the CLA → iterate with maintainers → land. One earlier attempt, [Grafana MCP #1166](https://github.com/grafana/mcp-grafana/pull/1166), was closed as won't-fix — the maintainer prefers the HTTP transport for that case.
 
 ## Security hardening
@@ -101,11 +120,18 @@ Full write-up: [LC Website & Network Security Hardening — audit → remediatio
 | --- | --- | --- |
 | Linux · Docker · Kubernetes · Helm · Argo CD · GitHub Actions | TypeScript · Python · FastAPI · Fastify · PostgreSQL | OpenTelemetry · Prometheus · Grafana · LangGraph · LangChain · RAG · pgvector · Ollama |
 
+## Teaching & technical education
+
+I teach AI, Python programming, data analytics, computer science, cybersecurity and digital skills in English in higher-education settings in the Paris region. My teaching portfolio describes the modules, course design and practical classroom work.
+
+- [Teaching portfolio — English-medium AI & computer science lecturer in Paris](https://syedtashfin.com/teaching)
+- [Freelance-Teaching repository](https://github.com/SyedTashfin/Freelance-Teaching) — teaching microsite source.
+
 ## Get in touch
 
 Open to applied-AI, LLM-systems, backend and platform roles — Paris or remote. The fastest read is the [six-page engineering brief](assets/from-commit-to-observable-rollback.pdf); the deepest is the [portfolio evidence map](https://syedtashfin.com/evidence-map).
 
-[Email](mailto:syed@syedtashfin.com) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Portfolio](https://syedtashfin.com)
+[Email](mailto:syed@syedtashfin.com) · [LinkedIn](https://www.linkedin.com/in/syed-mostafa) · [Portfolio](https://syedtashfin.com) · [Teaching portfolio](https://syedtashfin.com/teaching)
 
 <div align="center">
 
