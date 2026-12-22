@@ -31,7 +31,11 @@ I build AI systems that connect models to tools, data and real workflows, with a
 - **[Thales — Multimodal Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
 - **[OpsPilot](https://github.com/SyedTashfin/OpsPilot)** — Runbook RAG and evidence-grounded incident diagnosis using pgvector, structured outputs and Langfuse tracing; offline tests with synthetic telemetry.
 
-**Core stack:** Python · TypeScript · LangGraph · FastAPI · PostgreSQL · Ollama · Docker · OpenTelemetry
+## Technology in context
+
+![Technology map: LC Academy — LangGraph, LangChain Core, TypeScript, PostgreSQL; OpsPilot — Fastify, pgvector, Ollama, Langfuse; Thales — Python, FastAPI, Celery, YOLO, Whisper; LLM Council — Ollama, TypeScript, Zod, SQLite; Paijar — Node.js, Express, PostgreSQL, Docker.](assets/technology-in-context.svg)
+
+[LC Academy source](https://github.com/linguisticcom/OpenMAIC) · [LLM Council](https://github.com/SyedTashfin/Local-Multi-LLM-Orchestrator) · [Backend experience](https://syedtashfin.com/about)
 
 <details>
 <summary>More engineering work & technical case studies</summary>
@@ -46,12 +50,17 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 </details>
 
+## Education
+
+- **ESILV — Diplôme d’ingénieur programme (Bac+5)** · Cybersecurity & Cloud Computing, Paris · 2024–2026. CTI-accredited programme; Thales multimodal video-indexing team project.
+- **University of Greenwich — BSc (Hons) Computing, First Class Honours** · 2020–2024. [Final-year project: secure blockchain e-voting](https://github.com/SyedTashfin/Bangladesh-E-Voting).
+
+English C2 · French B1
+
 <details>
-<summary>Education & teaching</summary>
+<summary>University teaching</summary>
 
-First Class Computing degree, University of Greenwich. Engineering studies in Cybersecurity and Cloud Computing at ESILV. English C2; French B1.
-
-English-medium university teaching in AI for business, digital strategy, Python, cloud and cybersecurity. [Teaching portfolio](https://syedtashfin.com/teaching).
+English-medium teaching in AI for business, digital strategy, Python, cloud and cybersecurity. [Teaching portfolio](https://syedtashfin.com/teaching).
 
 </details>
 
