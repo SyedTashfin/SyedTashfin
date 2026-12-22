@@ -33,9 +33,9 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 ## Technology in context
 
-![Technology map: LC Academy — LangGraph, LangChain Core, TypeScript, PostgreSQL; OpsPilot — Fastify, pgvector, Ollama, Langfuse; Thales — Python, FastAPI, Celery, YOLO, Whisper; LLM Council — Ollama, TypeScript, Zod, SQLite; Paijar — Node.js, Express, PostgreSQL, Docker.](assets/technology-in-context.svg)
+![Engineering evidence by domain. AI agents: LC Academy, LangGraph and LangChain Core. Retrieval: OpsPilot, pgvector and Langfuse. Agent reliability: Python cancellation conformance pilot (four frameworks). Private AI: Hermes, local Ollama/Qwen, authenticated gateway and LLM Council. Multimodal: Thales, FastAPI, YOLO and Whisper. Security and cloud: LC hardening, Cloudflare Tunnel and Nginx. Backend and delivery: Paijar and GitOps lab, PostgreSQL, Node.js, Docker and Kubernetes.](assets/technology-in-context.svg)
 
-[LC Academy source](https://github.com/linguisticcom/OpenMAIC) · [LLM Council](https://github.com/SyedTashfin/Local-Multi-LLM-Orchestrator) · [Backend experience](https://syedtashfin.com/about)
+[Agent evaluation](https://github.com/SyedTashfin/agent-cancel-conformance) · [Local inference pilot](https://syedtashfin.com/case-studies/linguistic-communication-edtech#governed-local-ai-feasibility-path) · [Security case study](https://syedtashfin.com/case-studies/lc-website-security-hardening) · [GitOps lab](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab)
 
 <details>
 <summary>More engineering work & technical case studies</summary>
