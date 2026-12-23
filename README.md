@@ -16,12 +16,15 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 ## Open-source contributions
 
+10 merged pull requests in external repositories, including selected work below.
+
 | Project | Merged contribution |
 | --- | --- |
 | [Model Context Protocol #2862](https://github.com/modelcontextprotocol/typescript-sdk/pull/2862) | Fixed client metadata loss in `input_required` responses; released in [client v2.2.0](https://www.npmjs.com/package/@modelcontextprotocol/client/v/2.2.0). |
 | [OpenTelemetry GenAI #871](https://github.com/open-telemetry/opentelemetry-python-genai/pull/871) | Restored AWS Bedrock request telemetry for file-like bodies. |
 | [OpenTelemetry Browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429) | Added Long Animation Frames instrumentation; released in [v0.12.1](https://www.npmjs.com/package/@opentelemetry/browser-instrumentation/v/0.12.1). |
 | [GitGuardian #1635](https://github.com/GitGuardian/ggshield/pull/1635) | Fixed a scenario where pre-push secret scanning could silently be skipped. |
+| [Qonto Skills #142](https://github.com/qonto/skills/pull/142) | Contributed a read-only AI agent skill for shareholder-account reconciliation, with traceable transaction evidence and human confirmation. |
 
 [All merged contributions](https://github.com/pulls?q=is%3Apr+author%3ASyedTashfin+is%3Amerged+-user%3ASyedTashfin) · [Work in review](https://github.com/pulls?q=is%3Apr+author%3ASyedTashfin+is%3Aopen+-user%3ASyedTashfin)
 
