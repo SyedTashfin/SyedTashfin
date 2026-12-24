@@ -2,7 +2,7 @@
 
 # Syed Mohammad Shah Mostafa (Syed Tashfin)
 
-### AI Engineer · Paris, France
+### Applied AI Engineer · Paris, France
 
 LLM agents · RAG · Backend engineering · AI observability
 
@@ -33,6 +33,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 - **[LC Academy](https://syedtashfin.com/case-studies/linguistic-communication-edtech)** — Shipped an AI-assisted course platform with LangGraph, typed tools, four model providers and staff review before publication. Professional work at Linguistic Communication.
 - **[Thales — Multimodal Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
 - **[OpsPilot](https://github.com/SyedTashfin/OpsPilot)** — Runbook RAG and evidence-grounded incident diagnosis using pgvector, structured outputs and Langfuse tracing; offline tests with synthetic telemetry.
+- **[Metric Evidence](https://github.com/SyedTashfin/Cloud-Analytics-ML-Pipeline)** — Deterministic PySpark conversion analysis, verifiable evidence packs and local MCP integration; experimental profiling on 100,000 synthetic sessions.
 
 ## Technology in context
 
@@ -47,8 +48,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 - [Secure teacher onboarding](https://syedtashfin.com/case-studies/secure-teacher-onboarding-document-pipeline) — Document pipeline with private storage and controlled access.
 - [LC security hardening](https://syedtashfin.com/case-studies/lc-website-security-hardening) — Production security controls, tested in staging and production.
 - [Multi-tenant GitOps lab](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab) — Kubernetes, Argo CD, policy-controlled deployment and rollback.
-- [PageIndex RAG benchmark](https://github.com/SyedTashfin/pageindex-rag-bench) — Ongoing retrieval evaluation; full results pending.
-- [Cloud analytics ML pipeline](https://github.com/SyedTashfin/Cloud-Analytics-ML-Pipeline) — Config-driven PySpark ingestion, feature engineering and evaluation.
+- [PageIndex RAG benchmark](https://github.com/SyedTashfin/pageindex-rag-bench/tree/main/experiments/orchid9) — Published bounded 48-trial diagnostic separating retrieval evidence from agent orchestration failures.
 - [Full case-study collection](https://syedtashfin.com/case-studies) · [Evidence map](https://syedtashfin.com/evidence-map)
 
 </details>
