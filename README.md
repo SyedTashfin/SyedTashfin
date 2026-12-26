@@ -37,25 +37,25 @@ I build AI systems that connect models to tools, data and real workflows, with a
 ## Selected engineering work
 
 - **[LC Academy](https://syedtashfin.com/case-studies/linguistic-communication-edtech)** — Shipped an AI-assisted course platform with LangGraph, typed tools, four model providers and staff review before publication. Professional work at Linguistic Communication.
-- **[Agent Release Gate](https://github.com/SyedTashfin/AgentReleaseGate)** — Agent release regression checks in synthetic tool environments, with inspectable evidence and fail-closed policy checks. Developed for Linguistic Communication; no production adoption claim.
-- **[Thales — Multimodal Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
+- **[AgentPrecheck](https://github.com/SyedTashfin/AgentReleaseGate)** — Agent release regression checks in synthetic tool environments, with inspectable evidence and fail-closed policy checks. Developed for Linguistic Communication; no production adoption claim.
+- **[Thales Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
 - **[OpsPilot](https://github.com/SyedTashfin/OpsPilot)** — Runbook RAG and evidence-grounded incident diagnosis using pgvector, structured outputs and Langfuse tracing; offline tests with synthetic telemetry.
 - **[Metric Evidence](https://github.com/SyedTashfin/Cloud-Analytics-ML-Pipeline)** — Deterministic PySpark conversion analysis, verifiable evidence packs and local MCP integration; experimental profiling on 100,000 synthetic sessions.
 
 ## Technology in context
 
-![Engineering evidence by domain. AI agents: LC Academy, LangGraph and LangChain Core. Retrieval: OpsPilot, pgvector and Langfuse. Agent reliability: Python cancellation conformance pilot (four frameworks). Private AI: Hermes, local Ollama/Qwen, authenticated gateway and LLM Council. Multimodal: Thales, FastAPI, YOLO and Whisper. Security and cloud: LC hardening, Cloudflare Tunnel and Nginx. Backend and delivery: Paijar and GitOps lab, PostgreSQL, Node.js, Docker and Kubernetes.](assets/technology-in-context.svg)
+![Engineering evidence by domain. AI agents: LC Academy, LangGraph and LangChain Core. Retrieval: OpsPilot, pgvector and Langfuse. Agent reliability: Python cancellation conformance pilot (four frameworks). Private AI: Hermes, local Ollama/Qwen, authenticated gateway and CouncilRun. Multimodal: Thales, FastAPI, YOLO and Whisper. Security and cloud: LC hardening, Cloudflare Tunnel and Nginx. Backend and delivery: Paijar and GitOps lab, PostgreSQL, Node.js, Docker and Kubernetes.](assets/technology-in-context.svg)
 
-[Agent evaluation](https://github.com/SyedTashfin/agent-cancel-conformance) · [Local inference pilot](https://syedtashfin.com/case-studies/linguistic-communication-edtech#governed-local-ai-feasibility-path) · [Security case study](https://syedtashfin.com/case-studies/lc-website-security-hardening) · [GitOps lab](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab)
+[AgentCancelSpec](https://github.com/SyedTashfin/agent-cancel-conformance) · [Local inference pilot](https://syedtashfin.com/case-studies/linguistic-communication-edtech#governed-local-ai-feasibility-path) · [Security case study](https://syedtashfin.com/case-studies/lc-website-security-hardening) · [TenantRollout](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab)
 
 <details>
 <summary>More engineering work & technical case studies</summary>
 
-- [LLM Council](https://github.com/SyedTashfin/Local-Multi-LLM-Orchestrator) — Local multi-model orchestration with anonymous peer review and synthesis.
+- [CouncilRun](https://github.com/SyedTashfin/Local-Multi-LLM-Orchestrator) — Local multi-model orchestration with anonymous peer review and synthesis.
 - [Secure teacher onboarding](https://syedtashfin.com/case-studies/secure-teacher-onboarding-document-pipeline) — Document pipeline with private storage and controlled access.
 - [LC security hardening](https://syedtashfin.com/case-studies/lc-website-security-hardening) — Production security controls, tested in staging and production.
-- [Multi-tenant GitOps lab](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab) — Kubernetes, Argo CD, policy-controlled deployment and rollback.
-- [PageIndex RAG benchmark](https://github.com/SyedTashfin/pageindex-rag-bench/tree/main/experiments/orchid9) — Published bounded 48-trial diagnostic separating retrieval evidence from agent orchestration failures.
+- [TenantRollout](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab) — Kubernetes, Argo CD, policy-controlled deployment and rollback.
+- [RetrievalReplay](https://github.com/SyedTashfin/pageindex-rag-bench/tree/main/experiments/orchid9) — Published bounded 48-trial diagnostic separating retrieval evidence from agent orchestration failures.
 - [Full case-study collection](https://syedtashfin.com/case-studies) · [Evidence map](https://syedtashfin.com/evidence-map)
 
 </details>
