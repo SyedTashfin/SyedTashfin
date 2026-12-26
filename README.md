@@ -22,15 +22,22 @@ I build AI systems that connect models to tools, data and real workflows, with a
 | --- | --- |
 | [Model Context Protocol #2862](https://github.com/modelcontextprotocol/typescript-sdk/pull/2862) | Fixed client metadata loss in `input_required` responses; released in [client v2.2.0](https://www.npmjs.com/package/@modelcontextprotocol/client/v/2.2.0). |
 | [OpenTelemetry GenAI #871](https://github.com/open-telemetry/opentelemetry-python-genai/pull/871) | Restored AWS Bedrock request telemetry for file-like bodies. |
-| [OpenTelemetry Browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429) | Added Long Animation Frames instrumentation; released in [v0.12.1](https://www.npmjs.com/package/@opentelemetry/browser-instrumentation/v/0.12.1). |
+| [OpenTelemetry Browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429) | Added Long Animation Frames instrumentation; released in [v0.12.0](https://github.com/open-telemetry/opentelemetry-browser/releases/tag/browser-instrumentation-v0.12.0). |
 | [GitGuardian #1635](https://github.com/GitGuardian/ggshield/pull/1635) | Fixed a scenario where pre-push secret scanning could silently be skipped. |
 | [Qonto Skills #142](https://github.com/qonto/skills/pull/142) | Contributed a read-only AI agent skill for shareholder-account reconciliation, with traceable transaction evidence and human confirmation. |
 
 [All merged contributions](https://github.com/pulls?q=is%3Apr+author%3ASyedTashfin+is%3Amerged+-user%3ASyedTashfin) · [Work in review](https://github.com/pulls?q=is%3Apr+author%3ASyedTashfin+is%3Aopen+-user%3ASyedTashfin)
 
+## Engineering experience
+
+- **Applied AI Engineering, Linguistic Communication** · Apr 2026–Present.
+- **DevSecOps, Linguistic Communication** · Sep 2024–Aug 2025, including the documented SyntaxMap placement (Apr–Aug 2025).
+- **Full-Stack Developer, Paijar** · Nov 2022–Sep 2024.
+
 ## Selected engineering work
 
 - **[LC Academy](https://syedtashfin.com/case-studies/linguistic-communication-edtech)** — Shipped an AI-assisted course platform with LangGraph, typed tools, four model providers and staff review before publication. Professional work at Linguistic Communication.
+- **[Agent Release Gate](https://github.com/SyedTashfin/AgentReleaseGate)** — Agent release regression checks in synthetic tool environments, with inspectable evidence and fail-closed policy checks. Developed for Linguistic Communication; no production adoption claim.
 - **[Thales — Multimodal Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
 - **[OpsPilot](https://github.com/SyedTashfin/OpsPilot)** — Runbook RAG and evidence-grounded incident diagnosis using pgvector, structured outputs and Langfuse tracing; offline tests with synthetic telemetry.
 - **[Metric Evidence](https://github.com/SyedTashfin/Cloud-Analytics-ML-Pipeline)** — Deterministic PySpark conversion analysis, verifiable evidence packs and local MCP integration; experimental profiling on 100,000 synthetic sessions.
@@ -56,7 +63,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 ## Education
 
 - **ESILV — Diplôme d’ingénieur programme (Bac+5)** · Cybersecurity & Cloud Computing, Paris · 2024–2026. CTI-accredited programme; Thales multimodal video-indexing team project.
-- **University of Greenwich — BSc (Hons) Computing, First Class Honours** · 2020–2024. [Final-year project: secure blockchain e-voting](https://github.com/SyedTashfin/Bangladesh-E-Voting).
+- **University of Greenwich — BSc (Hons) Computing, First Class Honours** · London, United Kingdom · 2020–2024. [Final-year project: secure blockchain e-voting](https://github.com/SyedTashfin/Bangladesh-E-Voting).
 
 English C2 · French B1
 
