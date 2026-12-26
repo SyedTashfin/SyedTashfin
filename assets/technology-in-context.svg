@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="740" height="516" viewBox="0 0 740 516" role="img" aria-labelledby="title description">
 <title id="title">Engineering evidence by domain</title>
-<desc id="description">AI agents — LC Academy: LangGraph · LangChain Core · TypeScript; Retrieval &amp; RAG — OpsPilot: pgvector · Fastify · Langfuse; Agent reliability — Cancellation conformance pilot: Python · Giskard · LangGraph · Pydantic AI · OpenAI Agents; Private AI — Hermes local-inference pilot · LLM Council: Ollama · Qwen · authenticated gateway; Multimodal AI — Thales video-indexing project: Python · FastAPI · YOLO · Whisper; Security &amp; cloud — LC platform hardening: Cloudflare Tunnel · Nginx · access control; Backend &amp; delivery — Paijar · GitOps lab: PostgreSQL · Node.js · Docker · Kubernetes</desc>
+<desc id="description">AI agents — LC Academy: LangGraph · LangChain Core · TypeScript; Retrieval &amp; RAG — OpsPilot: pgvector · Fastify · Langfuse; Agent reliability — Cancellation conformance pilot: Python · Giskard · LangGraph · Pydantic AI · OpenAI Agents; Private AI — Hermes local-inference pilot · CouncilRun: Ollama · Qwen · authenticated gateway; Multimodal AI — Thales video-indexing project: Python · FastAPI · YOLO · Whisper; Security &amp; cloud — LC platform hardening: Cloudflare Tunnel · Nginx · access control; Backend &amp; delivery — Paijar · TenantRollout: PostgreSQL · Node.js · Docker · Kubernetes</desc>
 <rect width="740" height="516" fill="#101418"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="20" y="24" font-size="16" letter-spacing="1.4" font-weight="600" fill="#9ba5ae">DOMAIN</text>
@@ -19,7 +19,7 @@
 <text x="255" y="224" font-size="17" fill="#b9c3cc">Python · Giskard · LangGraph · Pydantic AI · OpenAI Agents</text>
 <path d="M20 238 H720" stroke="#39434d" stroke-width="1"/>
 <text x="20" y="269" font-size="21" font-weight="400" fill="#cbd4dc">Private AI</text>
-<text x="255" y="267" font-size="20" font-weight="600" fill="#e7ebee">Hermes local-inference pilot · LLM Council</text>
+<text x="255" y="267" font-size="20" font-weight="600" fill="#e7ebee">Hermes local-inference pilot · CouncilRun</text>
 <text x="255" y="291" font-size="17" fill="#b9c3cc">Ollama · Qwen · authenticated gateway</text>
 <path d="M20 305 H720" stroke="#39434d" stroke-width="1"/>
 <text x="20" y="336" font-size="21" font-weight="400" fill="#cbd4dc">Multimodal AI</text>
@@ -31,7 +31,7 @@
 <text x="255" y="425" font-size="17" fill="#b9c3cc">Cloudflare Tunnel · Nginx · access control</text>
 <path d="M20 439 H720" stroke="#39434d" stroke-width="1"/>
 <text x="20" y="470" font-size="21" font-weight="400" fill="#cbd4dc">Backend &amp; delivery</text>
-<text x="255" y="468" font-size="20" font-weight="600" fill="#e7ebee">Paijar · GitOps lab</text>
+<text x="255" y="468" font-size="20" font-weight="600" fill="#e7ebee">Paijar · TenantRollout</text>
 <text x="255" y="492" font-size="17" fill="#b9c3cc">PostgreSQL · Node.js · Docker · Kubernetes</text>
 <path d="M20 506 H720" stroke="#39434d" stroke-width="1"/>
 </g></svg>

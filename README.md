@@ -44,7 +44,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 ## Technology in context
 
-![Engineering evidence by domain. AI agents: LC Academy, LangGraph and LangChain Core. Retrieval: OpsPilot, pgvector and Langfuse. Agent reliability: Python cancellation conformance pilot (four frameworks). Private AI: Hermes, local Ollama/Qwen, authenticated gateway and CouncilRun. Multimodal: Thales, FastAPI, YOLO and Whisper. Security and cloud: LC hardening, Cloudflare Tunnel and Nginx. Backend and delivery: Paijar and GitOps lab, PostgreSQL, Node.js, Docker and Kubernetes.](assets/technology-in-context.svg)
+![Engineering evidence by domain. AI agents: LC Academy, LangGraph and LangChain Core. Retrieval: OpsPilot, pgvector and Langfuse. Agent reliability: Python cancellation conformance pilot (four frameworks). Private AI: Hermes, local Ollama/Qwen, authenticated gateway and CouncilRun. Multimodal: Thales, FastAPI, YOLO and Whisper. Security and cloud: LC hardening, Cloudflare Tunnel and Nginx. Backend and delivery: Paijar and TenantRollout, PostgreSQL, Node.js, Docker and Kubernetes.](assets/technology-in-context.svg)
 
 [AgentCancelSpec](https://github.com/SyedTashfin/agent-cancel-conformance) · [Local inference pilot](https://syedtashfin.com/case-studies/linguistic-communication-edtech#governed-local-ai-feasibility-path) · [Security case study](https://syedtashfin.com/case-studies/lc-website-security-hardening) · [TenantRollout](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab)
 
@@ -63,7 +63,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 ## Education
 
 - **ESILV — Diplôme d’ingénieur programme (Bac+5)** · Cybersecurity & Cloud Computing, Paris · 2024–2026. CTI-accredited programme; Thales multimodal video-indexing team project.
-- **University of Greenwich — BSc (Hons) Computing, First Class Honours** · London, United Kingdom · 2020–2024. [Final-year project: secure blockchain e-voting](https://github.com/SyedTashfin/Bangladesh-E-Voting).
+- **University of Greenwich — BSc (Hons) Computing, First Class Honours** · London, United Kingdom · 2020–2024. [Final-year project: blockchain e-voting prototype](https://github.com/SyedTashfin/Bangladesh-E-Voting).
 
 English C2 · French B1
 
