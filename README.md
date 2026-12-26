@@ -30,14 +30,15 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 ## Engineering experience
 
-- **Applied AI Engineering, Linguistic Communication** · Apr 2026–Present.
-- **DevSecOps, Linguistic Communication** · Sep 2024–Aug 2025. Application security and release verification for SyntaxMap.
+- **Applied AI Engineer, Linguistic Communication** · Mar 2025–Present.
+- **DevSecOps, Linguistic Communication** · Sep 2024–Feb 2025.
 - **Full-Stack Developer, Paijar** · Nov 2022–Sep 2024.
 
 ## Selected engineering work
 
 - **[LC Academy](https://syedtashfin.com/case-studies/linguistic-communication-edtech)** — Shipped an AI-assisted course platform with LangGraph, typed tools, four model providers and staff review before publication. Professional work at Linguistic Communication.
 - **[AgentPrecheck](https://github.com/SyedTashfin/AgentReleaseGate)** — Agent release regression checks in synthetic tool environments, with inspectable evidence and fail-closed policy checks. Developed for Linguistic Communication; no production adoption claim.
+- **[SyntaxMap](https://github.com/SyedTashfin/Syntax-Map)** — Application security and release verification for the English grammar classroom prototype, Apr–Aug 2025.
 - **[Thales Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
 - **[OpsPilot](https://github.com/SyedTashfin/OpsPilot)** — Runbook RAG and evidence-grounded incident diagnosis using pgvector, structured outputs and Langfuse tracing; offline tests with synthetic telemetry.
 - **[Metric Evidence](https://github.com/SyedTashfin/Cloud-Analytics-ML-Pipeline)** — Deterministic PySpark conversion analysis, verifiable evidence packs and local MCP integration; experimental profiling on 100,000 synthetic sessions.
