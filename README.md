@@ -31,7 +31,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 ## Engineering experience
 
 - **Applied AI Engineering, Linguistic Communication** · Apr 2026–Present.
-- **DevSecOps, Linguistic Communication** · Sep 2024–Aug 2025, including the documented SyntaxMap placement (Apr–Aug 2025).
+- **DevSecOps, Linguistic Communication** · Sep 2024–Aug 2025. Application security and release verification for SyntaxMap.
 - **Full-Stack Developer, Paijar** · Nov 2022–Sep 2024.
 
 ## Selected engineering work
