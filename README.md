@@ -16,10 +16,11 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 ## Open-source contributions
 
-10 merged pull requests in external repositories, including selected work below.
+11 merged pull requests across 8 external repositories, including selected work below.
 
 | Project | Merged contribution |
 | --- | --- |
+| [Kyutai Pocket TTS #479](https://github.com/kyutai-labs/pocket-tts/pull/479) | Fixed early stream cancellation so inference workers stop when the caller closes the audio stream; reduced extra generation steps in the reproduced case from 81 to 0. |
 | [Model Context Protocol #2862](https://github.com/modelcontextprotocol/typescript-sdk/pull/2862) | Fixed client metadata loss in `input_required` responses; released in [client v2.2.0](https://www.npmjs.com/package/@modelcontextprotocol/client/v/2.2.0). |
 | [OpenTelemetry GenAI #871](https://github.com/open-telemetry/opentelemetry-python-genai/pull/871) | Restored AWS Bedrock request telemetry for file-like bodies. |
 | [OpenTelemetry Browser #429](https://github.com/open-telemetry/opentelemetry-browser/pull/429) | Added Long Animation Frames instrumentation; released in [v0.12.0](https://github.com/open-telemetry/opentelemetry-browser/releases/tag/browser-instrumentation-v0.12.0). |
@@ -30,8 +31,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 
 ## Engineering experience
 
-- **Applied AI Engineer, Linguistic Communication** · Mar 2025–Present.
-- **DevSecOps, Linguistic Communication** · Sep 2024–Feb 2025.
+- **Applied AI Engineer, Linguistic Communication** · Sep 2024–Present.
 - **Full-Stack Developer, Paijar** · Nov 2022–Sep 2024.
 
 ## Selected engineering work
