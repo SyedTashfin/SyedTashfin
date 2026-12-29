@@ -37,7 +37,7 @@ I build AI systems that connect models to tools, data and real workflows, with a
 ## Selected engineering work
 
 - **[LC Academy](https://syedtashfin.com/case-studies/linguistic-communication-edtech)** — Shipped an AI-assisted course platform with LangGraph, typed tools, four model providers and staff review before publication. Professional work at Linguistic Communication.
-- **[AgentPrecheck](https://github.com/SyedTashfin/AgentReleaseGate)** — Agent release regression checks in synthetic tool environments, with inspectable evidence and fail-closed policy checks. Developed for Linguistic Communication; no production adoption claim.
+- **[AgentPrecheck](https://github.com/SyedTashfin/AgentPrecheck)** — Agent release regression checks in synthetic tool environments, with inspectable evidence and fail-closed policy checks. Developed for Linguistic Communication; no production adoption claim.
 - **[SyntaxMap](https://github.com/SyedTashfin/Syntax-Map)** — Application security and release verification for the English grammar classroom prototype, Apr–Aug 2025.
 - **[Thales Video Indexing](https://github.com/SyedTashfin/Thales-optronic-video-indexing)** — Built a video-data pipeline using FastAPI, Celery, YOLO, OCR and Whisper for semantic search. Engineering team project at ESILV.
 - **[OpsPilot](https://github.com/SyedTashfin/OpsPilot)** — Runbook RAG and evidence-grounded incident diagnosis using pgvector, structured outputs and Langfuse tracing; offline tests with synthetic telemetry.
